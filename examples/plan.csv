@@ -1,0 +1,5 @@
+campaign,share,cost_low,cost_high,result,source
+WhatsApp chats,0.15,120,220,chats started,account data 30 days
+Website bookings,0.40,600,1500,bookings or video-call requests,account data 30 days
+Store visits by radius,0.225,50,110,taps on directions or call,first estimate
+Lead form,0.225,140,380,form leads,first estimate
