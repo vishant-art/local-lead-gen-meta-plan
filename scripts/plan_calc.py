@@ -28,6 +28,10 @@ def cmd_budget(a):
     rows = list(csv.DictReader(open(a.plan)))
     if not rows:
         sys.exit("plan file is empty")
+    missing = {"campaign", "share", "cost_low", "cost_high"} - set(rows[0])
+    if missing:
+        sys.exit(f"plan file is missing column(s): {', '.join(sorted(missing))}. "
+                 "Needed: campaign, share, cost_low, cost_high, result, source")
     total_share = sum(float(r["share"]) for r in rows)
     if abs(total_share - 1) > 0.001:
         print(f"WARNING: shares add up to {total_share:.3f}, not 1.0. Fix the plan before you show it.\n")

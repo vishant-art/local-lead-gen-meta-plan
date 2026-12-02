@@ -13,7 +13,7 @@ For brands where the sale happens in a store, on a call or after a chat, and the
 - An existing account spends on chats and leads, and the store team says the leads are poor.
 - You are adding store-visit ads for a new store or a new city.
 
-Before you build any single campaign from the plan, run it through the `meta-campaign-proposal-check` skill. Once ads are live, run the `meta-ad-round` skill for the daily checks, and `meta-ad-hygiene` on every ad before it goes live.
+Before you build any single campaign from the plan, run it through the [`meta-campaign-proposal-check`](https://github.com/vishant-art/meta-campaign-proposal-check) skill. Once ads are live, run the [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) skill for the daily checks, and [`meta-ad-hygiene`](https://github.com/vishant-art/meta-ad-hygiene) on every ad before it goes live.
 
 ## Inputs needed
 
@@ -50,7 +50,7 @@ Why four: each type needs its own creatives, its own reporting line and its own 
 ### WhatsApp chats
 
 - Optimise for conversations. In one account a WhatsApp ad set optimised for the purchase pixel got many taps and zero counted chats.
-- The conversations goal allows only 1-day click attribution, and attribution cannot be changed after the ad set is created. Pick it at build.
+- In the accounts we ran, the conversations goal offered only 1-day click attribution, and the attribution setting could not be changed after the ad set was created. Check the options in Ads Manager and pick it at build.
 - Prefill the first message for the ad ("Hi, I'd like to see your proposal rings and prices"). The store team then knows which ad started the chat.
 - Give every WhatsApp ad set a buyer signal: interests, life events (newly engaged, newlywed) or high-income pin codes. Broad WhatsApp ads bring many chats that never answer. Life-event audiences can be small; check the size.
 - Use one targeting type per ad set. Do not mix life events with interests, or you cannot tell which worked.
@@ -166,4 +166,4 @@ A jewellery brand with 10 stores in 4 cities. Budget Rs 5,00,000 for the first m
 - A creative count by campaign, format and city, with dates.
 - The claim guardrail list, approved by the brand.
 - A review date and the rule for moving budget after it.
-- If the plan goes to the brand as a deck, run the text through the `plain-english-copy-gate` skill.
+- If the plan goes to the brand as a deck, run the text through the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill.
